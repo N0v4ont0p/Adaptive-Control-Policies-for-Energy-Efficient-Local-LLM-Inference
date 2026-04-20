@@ -1,0 +1,15 @@
+{
+  "trace": "chat_trace.jsonl",
+  "policy": "routing_only",
+  "backend": "simulator",
+  "seed": 43,
+  "requests": 120,
+  "successes": 90,
+  "success_rate": 0.75,
+  "avg_quality": 0.666951,
+  "avg_latency_ms": 1022.76501,
+  "avg_energy_j": 9.15526,
+  "task_success_per_joule": 0.08192,
+  "total_energy_j": 1098.63123,
+  "total_latency_ms": 122731.8012
+}

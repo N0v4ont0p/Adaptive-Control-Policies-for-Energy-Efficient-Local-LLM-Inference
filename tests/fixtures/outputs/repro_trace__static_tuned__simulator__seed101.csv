@@ -1,0 +1,6 @@
+request_id,workload,policy_name,model_tier,context_budget,cache_mode,speculative_decode,latency_ms,energy_j,quality_score,task_success,thermal_out
+r1,chat,static_tuned,medium,3072,standard,False,660.3394,6.096147,0.833655,1,0.3371
+r2,rag,static_tuned,medium,3072,standard,False,2007.6786,20.424195,0.684626,1,0.5828
+r3,agent,static_tuned,medium,3072,standard,False,1976.8924,20.096803,0.720959,1,0.6283
+r4,chat,static_tuned,medium,3072,standard,False,970.8987,9.398736,0.763959,1,0.5009
+r5,rag,static_tuned,medium,3072,standard,False,2153.9779,21.979989,0.719887,1,0.7102

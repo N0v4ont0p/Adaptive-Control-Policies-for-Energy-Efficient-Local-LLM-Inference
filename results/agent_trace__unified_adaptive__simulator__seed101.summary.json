@@ -1,0 +1,15 @@
+{
+  "trace": "agent_trace.jsonl",
+  "policy": "unified_adaptive",
+  "backend": "simulator",
+  "seed": 101,
+  "requests": 120,
+  "successes": 113,
+  "success_rate": 0.941667,
+  "avg_quality": 0.708001,
+  "avg_latency_ms": 1791.782621,
+  "avg_energy_j": 18.005533,
+  "task_success_per_joule": 0.052299,
+  "total_energy_j": 2160.664002,
+  "total_latency_ms": 215013.9145
+}

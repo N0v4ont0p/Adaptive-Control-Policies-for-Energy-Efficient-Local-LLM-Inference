@@ -1,0 +1,6 @@
+{
+  "binary_path": "/absolute/path/to/llama-cli",
+  "model_path": "/absolute/path/to/model.gguf",
+  "threads": 4,
+  "timeout_sec": 60
+}

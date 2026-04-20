@@ -1,0 +1,5 @@
+{"request_id": "r1", "workload": "chat", "difficulty": 0.18, "prompt_tokens": 450, "output_tokens": 120, "reuse_score": 0.84, "retrieval_need": 0.22, "thermal_state": 0.31, "battery_state": 0.76}
+{"request_id": "r2", "workload": "rag", "difficulty": 0.73, "prompt_tokens": 2900, "output_tokens": 160, "reuse_score": 0.24, "retrieval_need": 0.86, "thermal_state": 0.58, "battery_state": 0.61}
+{"request_id": "r3", "workload": "agent", "difficulty": 0.66, "prompt_tokens": 2300, "output_tokens": 240, "reuse_score": 0.54, "retrieval_need": 0.71, "thermal_state": 0.63, "battery_state": 0.43}
+{"request_id": "r4", "workload": "chat", "difficulty": 0.42, "prompt_tokens": 980, "output_tokens": 140, "reuse_score": 0.71, "retrieval_need": 0.33, "thermal_state": 0.49, "battery_state": 0.67}
+{"request_id": "r5", "workload": "rag", "difficulty": 0.57, "prompt_tokens": 3100, "output_tokens": 180, "reuse_score": 0.29, "retrieval_need": 0.79, "thermal_state": 0.72, "battery_state": 0.38}

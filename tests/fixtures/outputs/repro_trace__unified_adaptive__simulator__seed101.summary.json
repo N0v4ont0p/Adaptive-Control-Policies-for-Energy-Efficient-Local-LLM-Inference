@@ -1,0 +1,15 @@
+{
+  "trace": "repro_trace.jsonl",
+  "policy": "unified_adaptive",
+  "backend": "simulator",
+  "seed": 101,
+  "requests": 5,
+  "successes": 5,
+  "success_rate": 1.0,
+  "avg_quality": 0.713069,
+  "avg_latency_ms": 1451.78902,
+  "avg_energy_j": 14.382179,
+  "task_success_per_joule": 0.06953,
+  "total_energy_j": 71.910893,
+  "total_latency_ms": 7258.9451
+}

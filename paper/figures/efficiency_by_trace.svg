@@ -1,0 +1,24 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='980' height='480' viewBox='0 0 980 480'>
+<rect width='100%' height='100%' fill='#f6f2ea'/>
+<text x='490.0' y='30' text-anchor='middle' font-size='22' fill='#1e2b2a' font-family='Georgia'>Task Success per Joule by Trace</text>
+<line x1='100' y1='390' x2='920' y2='390' stroke='#222' stroke-width='2'/>
+<line x1='100' y1='60' x2='100' y2='390' stroke='#222' stroke-width='2'/>
+<text x='236.66666666666666' y='414' text-anchor='middle' font-size='13' fill='#263a38' font-family='Georgia'>agent</text>
+<rect x='134.17' y='208.43' width='47.83' height='181.57' fill='#24403e' rx='3'/>
+<rect x='202.50' y='217.43' width='47.83' height='172.57' fill='#4d7ea8' rx='3'/>
+<rect x='270.83' y='203.59' width='47.83' height='186.41' fill='#db6c41' rx='3'/>
+<text x='510.0' y='414' text-anchor='middle' font-size='13' fill='#263a38' font-family='Georgia'>chat</text>
+<rect x='407.50' y='101.61' width='47.83' height='288.39' fill='#24403e' rx='3'/>
+<rect x='475.83' y='91.42' width='47.83' height='298.58' fill='#4d7ea8' rx='3'/>
+<rect x='544.17' y='60.00' width='47.83' height='330.00' fill='#db6c41' rx='3'/>
+<text x='783.3333333333333' y='414' text-anchor='middle' font-size='13' fill='#263a38' font-family='Georgia'>rag</text>
+<rect x='680.83' y='209.38' width='47.83' height='180.62' fill='#24403e' rx='3'/>
+<rect x='749.17' y='213.50' width='47.83' height='176.50' fill='#4d7ea8' rx='3'/>
+<rect x='817.50' y='208.58' width='47.83' height='181.42' fill='#db6c41' rx='3'/>
+<rect x='690' y='70' width='14' height='14' fill='#24403e'/>
+<text x='712' y='82' font-size='12' fill='#223' font-family='Georgia'>static_tuned</text>
+<rect x='690' y='94' width='14' height='14' fill='#4d7ea8'/>
+<text x='712' y='106' font-size='12' fill='#223' font-family='Georgia'>routing_only</text>
+<rect x='690' y='118' width='14' height='14' fill='#db6c41'/>
+<text x='712' y='130' font-size='12' fill='#223' font-family='Georgia'>unified_adaptive</text>
+</svg>

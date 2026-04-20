@@ -1,0 +1,14 @@
+{
+  "trace": "rag_trace.jsonl",
+  "policy": "routing_only",
+  "seed": 42,
+  "requests": 120,
+  "successes": 107,
+  "success_rate": 0.891667,
+  "avg_quality": 0.695637,
+  "avg_latency_ms": 1826.342333,
+  "avg_energy_j": 18.190095,
+  "task_success_per_joule": 0.049019,
+  "total_energy_j": 2182.811362,
+  "total_latency_ms": 219161.0799
+}

@@ -1,0 +1,15 @@
+{
+  "trace": "retrieval_heavy.jsonl",
+  "policy": "unified_adaptive",
+  "backend": "simulator",
+  "seed": 23,
+  "requests": 120,
+  "successes": 116,
+  "success_rate": 0.966667,
+  "avg_quality": 0.707977,
+  "avg_latency_ms": 1715.636441,
+  "avg_energy_j": 17.318621,
+  "task_success_per_joule": 0.055817,
+  "total_energy_j": 2078.234514,
+  "total_latency_ms": 205876.3729
+}

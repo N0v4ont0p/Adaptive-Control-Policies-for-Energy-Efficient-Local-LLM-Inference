@@ -1,0 +1,15 @@
+{
+  "trace": "thermal_spike.jsonl",
+  "policy": "static_tuned",
+  "backend": "simulator",
+  "seed": 31,
+  "requests": 120,
+  "successes": 120,
+  "success_rate": 1.0,
+  "avg_quality": 0.688632,
+  "avg_latency_ms": 1905.996373,
+  "avg_energy_j": 18.633604,
+  "task_success_per_joule": 0.053666,
+  "total_energy_j": 2236.032486,
+  "total_latency_ms": 228719.5648
+}

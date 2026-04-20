@@ -1,0 +1,15 @@
+{
+  "trace": "long_context.jsonl",
+  "policy": "static_tuned",
+  "backend": "simulator",
+  "seed": 11,
+  "requests": 120,
+  "successes": 94,
+  "success_rate": 0.783333,
+  "avg_quality": 0.674478,
+  "avg_latency_ms": 2769.700072,
+  "avg_energy_j": 28.348326,
+  "task_success_per_joule": 0.027632,
+  "total_energy_j": 3401.799118,
+  "total_latency_ms": 332364.0086
+}

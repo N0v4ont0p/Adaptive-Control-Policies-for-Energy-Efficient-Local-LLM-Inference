@@ -1,0 +1,14 @@
+{
+  "trace": "agent_trace.jsonl",
+  "policy": "routing_only",
+  "seed": 7,
+  "requests": 120,
+  "successes": 100,
+  "success_rate": 0.833333,
+  "avg_quality": 0.679617,
+  "avg_latency_ms": 1740.550527,
+  "avg_energy_j": 17.016687,
+  "task_success_per_joule": 0.048972,
+  "total_energy_j": 2042.002459,
+  "total_latency_ms": 208866.0632
+}

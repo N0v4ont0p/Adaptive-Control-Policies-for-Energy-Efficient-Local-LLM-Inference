@@ -1,0 +1,2 @@
+trace,policy,backend,seed,requests,successes,success_rate,avg_quality,avg_latency_ms,avg_energy_j,task_success_per_joule,total_energy_j,total_latency_ms
+chat_trace.jsonl,unified_adaptive,llamacpp,42,120,107,0.891667,0.688618,1014.492492,9.416075,0.094696,1129.92902,121739.0991

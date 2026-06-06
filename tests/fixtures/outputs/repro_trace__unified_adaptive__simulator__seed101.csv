@@ -1,6 +1,0 @@
-request_id,workload,policy_name,model_tier,context_budget,cache_mode,speculative_decode,latency_ms,energy_j,quality_score,task_success,thermal_out
-r1,chat,unified_adaptive,small,2048,prefix_reuse,False,462.2687,3.698088,0.723655,1,0.3101
-r2,rag,unified_adaptive,medium,4096,heavy_hitter,False,2044.803,20.980919,0.704626,1,0.6028
-r3,agent,unified_adaptive,medium,3072,heavy_hitter,False,1884.0477,18.911995,0.740959,1,0.6283
-r4,chat,unified_adaptive,small,3072,prefix_reuse,False,673.8462,5.740031,0.653959,1,0.4739
-r5,rag,unified_adaptive,medium,4096,heavy_hitter,False,2193.9795,22.57986,0.742145,1,0.7302

@@ -1,0 +1,51 @@
+{
+  "phase": 2,
+  "kind": "entropy_router_plus_simulated_battery",
+  "timestamp_utc": "2026-06-04T08:24:45.736086+00:00",
+  "tau_base": 0.2,
+  "tau_max_ln2": 0.6931471805599453,
+  "n_examples": 872,
+  "seed": 0,
+  "battery_capacity_units": 3668,
+  "battery_units_note": "SIMULATED compute units (layers computed), NOT joules. Real energy is Phase 3 via powermetrics (Rule 1).",
+  "static": {
+    "n": 872,
+    "accuracy": 0.9197247706422018,
+    "avg_exit_layer": 7.647935779816514,
+    "exit_layer_hist": {
+      "1": 0,
+      "2": 31,
+      "3": 27,
+      "4": 103,
+      "5": 30,
+      "6": 70,
+      "7": 124,
+      "8": 74,
+      "9": 236,
+      "10": 72,
+      "11": 20,
+      "12": 85
+    }
+  },
+  "battery": {
+    "n": 872,
+    "accuracy": 0.8486238532110092,
+    "avg_exit_layer": 4.126146788990826,
+    "exit_layer_hist": {
+      "1": 135,
+      "2": 228,
+      "3": 68,
+      "4": 133,
+      "5": 43,
+      "6": 68,
+      "7": 74,
+      "8": 30,
+      "9": 59,
+      "10": 22,
+      "11": 5,
+      "12": 7
+    }
+  },
+  "phase1_late_head_acc_for_reference": 0.9197,
+  "phase0_full_depth_acc_for_reference": 0.9243
+}

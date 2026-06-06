@@ -1,0 +1,61 @@
+{
+  "phase": 0,
+  "kind": "static_full_depth_baseline",
+  "timestamp_utc": "2026-06-04T07:58:54.038904+00:00",
+  "model": "textattack/bert-base-uncased-SST-2",
+  "num_layers": 12,
+  "device": "mps",
+  "torch_version": "2.8.0",
+  "seed": 0,
+  "max_length": 128,
+  "eval_split": "glue/sst2/validation",
+  "accuracy": 0.9243119266055045,
+  "num_eval_examples": 872,
+  "latency_bs1": {
+    "n_samples": 200,
+    "warmup": 10,
+    "median_ms": 6.537624999964464,
+    "mean_ms": 14.070937904975835,
+    "p90_ms": 15.271916000529018,
+    "min_ms": 4.911707999781356,
+    "max_ms": 221.0386249998919
+  },
+  "peak_process_ram_mb": 1083.421875,
+  "energy": {
+    "method": "powermetrics --samplers cpu_power (CPU+GPU+ANE), integrated as mean_power * duration",
+    "scope": "whole-SoC package power, NOT BERT-in-isolation; idle floor measured separately and subtracted for the attributable figure",
+    "idle": {
+      "label": "idle",
+      "log_file": "results/energy/idle_20260604_160418.log",
+      "interval_ms": 500,
+      "num_samples": 40,
+      "duration_s": 20.0,
+      "mean_cpu_w": 0.40802499999999997,
+      "mean_gpu_w": 0.0883,
+      "mean_ane_w": 0.0,
+      "mean_combined_w": 0.496325,
+      "peak_combined_w": 3.068,
+      "energy_j": 9.9265,
+      "parsed_at_utc": "2026-06-04T08:06:32.630365+00:00"
+    },
+    "active": {
+      "label": "active",
+      "log_file": "results/energy/active_20260604_160540.log",
+      "interval_ms": 500,
+      "num_samples": 36,
+      "duration_s": 18.0,
+      "mean_cpu_w": 2.6971944444444444,
+      "mean_gpu_w": 2.612,
+      "mean_ane_w": 0.0,
+      "mean_combined_w": 5.3091944444444445,
+      "peak_combined_w": 13.374,
+      "energy_j": 95.5655,
+      "parsed_at_utc": "2026-06-04T08:06:32.630782+00:00"
+    },
+    "inference_attributable_w": 4.812869444444445,
+    "workload_throughput_eps": 84.06,
+    "energy_per_example_j_total": 0.0631595817802099,
+    "energy_per_example_j_attributable": 0.057255168266053355,
+    "note": "Real measurement from logs under results/energy/. If these logs are deleted, this block is no longer valid (Rule 1)."
+  }
+}

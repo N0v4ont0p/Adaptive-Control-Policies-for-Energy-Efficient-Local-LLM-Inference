@@ -1,0 +1,40 @@
+{
+  "phase": 1,
+  "kind": "linear_exit_heads_frozen_backbone",
+  "timestamp_utc": "2026-06-04T08:19:15.453139+00:00",
+  "model": "textattack/bert-base-uncased-SST-2",
+  "head_input": "CLS_token_per_layer",
+  "head_arch": "Linear(768,2) x12, trained from scratch (uniform)",
+  "train": {
+    "epochs": 3,
+    "batch_size": 64,
+    "lr": 0.001,
+    "weight_decay": 0.01,
+    "optimizer": "AdamW",
+    "n_train": 67349,
+    "seed": 0
+  },
+  "eval_split": "glue/sst2/validation",
+  "n_val": 872,
+  "per_layer_val_acc": {
+    "1": 0.7190366972477065,
+    "2": 0.7626146788990825,
+    "3": 0.7775229357798165,
+    "4": 0.7844036697247706,
+    "5": 0.7878440366972477,
+    "6": 0.8268348623853211,
+    "7": 0.8577981651376146,
+    "8": 0.8727064220183486,
+    "9": 0.9002293577981652,
+    "10": 0.9197247706422018,
+    "11": 0.9197247706422018,
+    "12": 0.9197247706422018
+  },
+  "checkpoint": {
+    "all_heads_beat_random": true,
+    "spearman_layer_vs_acc": 0.9929823694376381,
+    "rises_with_depth": true,
+    "non_monotonic_dips_at_layers": []
+  },
+  "phase0_full_depth_acc_for_reference": 0.9243119266055045
+}
